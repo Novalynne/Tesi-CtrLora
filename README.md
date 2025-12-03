@@ -39,6 +39,8 @@ Follow these steps to set up your pod and start the server:
    Open a notebook on your pod and run:
 
    ```bash
+   # do the rm command only if you've already cloned this repository once
+   %rm -r Tesi-CtrLora
    !git clone https://github.com/Novalynne/Tesi-CtrLora.git
    %cd Tesi-CtrLora
    !pip install -r requirements.txt
@@ -54,5 +56,6 @@ Follow these steps to set up your pod and start the server:
         version = {1.0.0},
         year = {2024}
     }
+
 
 
